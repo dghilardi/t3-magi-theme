@@ -10,6 +10,7 @@ A dark theme for **T3 Code** inspired by the **MAGI / NERV** command consoles fr
 Alternatively, copy the file directly into your T3 Code themes directory:
 
 ```bash
+mkdir -p ~/.t3/userdata/themes
 cp magi-system.json ~/.t3/userdata/themes/magi-system.json
 ```
 
@@ -17,12 +18,11 @@ Then select **MAGI System** in **Settings → Themes**.
 
 ## Rolling Back to a Previous Version
 
-Every iteration is tagged in Git:
+Every iteration is tagged in Git (you can restore any version without modifying your checkout):
 
 ```bash
 git tag -l
-git checkout v9.1 -- magi-system.json
-cp magi-system.json ~/.t3/userdata/themes/magi-system.json
+git show v9.1:magi-system.json > ~/.t3/userdata/themes/magi-system.json
 ```
 
 ## Accessibility & Motion
