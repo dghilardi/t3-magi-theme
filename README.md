@@ -1,19 +1,23 @@
 # T3 Code — MAGI System Theme
 
-Tema dark per **T3 Code** ispirato al sistema **MAGI / NERV** di *Neon Genesis Evangelion*: CRT nero profondo, fosforo ambra NERV, A.T. Field esagonale responsivo, schema `MAGI-01` su *New thread*, telemetria live stile *Synchro Rate* su *Thread Details*, oscilloscopio *Harmonics* con split cromatico organico e modalità *Terminale Ibrido*.
+A dark theme for **T3 Code** inspired by the **MAGI / NERV** command consoles from *Neon Genesis Evangelion*: deep CRT black, NERV phosphor amber, responsive A.T. Field hex-mesh with a central reading scrim, `MAGI-01` schematic on empty threads, *Synchro Rate* telemetry styling for native Thread Details meters, an animated braided *Harmonics* oscilloscope with organic chromatic desync, and a hybrid terminal chat aesthetic.
 
-## Installazione rapida
+## Quick Install
 
-1. Copia il contenuto di [`magi-system.json`](./magi-system.json).
-2. In **T3 Code** vai su **Settings → Themes → Import theme** e incolla il JSON.
+1. Copy the contents of [`magi-system.json`](./magi-system.json).
+2. In **T3 Code**, open **Settings → Themes → Import theme** and paste the JSON.
 
-In alternativa, copia direttamente il file nella cartella temi:
+Alternatively, copy the file directly into your T3 Code themes directory:
 
 ```bash
 cp magi-system.json ~/.t3/userdata/themes/magi-system.json
 ```
 
-## Rollback a una versione precedente
+Then select **MAGI System** in **Settings → Themes**.
+
+## Rolling Back to a Previous Version
+
+Every iteration is tagged in Git:
 
 ```bash
 git tag -l
@@ -21,6 +25,10 @@ git checkout v9.1 -- magi-system.json
 cp magi-system.json ~/.t3/userdata/themes/magi-system.json
 ```
 
-## Licenza
+## Accessibility & Motion
 
-MIT — vedi [LICENSE](./LICENSE).
+All atmospheric animations (composer focus sweep, braided harmonics oscilloscope, phosphor print-in, and CRT caret) automatically stop when `prefers-reduced-motion: reduce` is enabled.
+
+## License
+
+MIT — see [LICENSE](./LICENSE).
